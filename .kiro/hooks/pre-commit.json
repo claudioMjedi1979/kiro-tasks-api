@@ -1,0 +1,12 @@
+{
+  "name": "Run Tests on Commit",
+  "version": "1.0.0",
+  "description": "Roda a suite de testes unitários antes de cada commit para garantir que nada quebrou.",
+  "when": {
+    "type": "userTriggered"
+  },
+  "then": {
+    "type": "runCommand",
+    "command": "cd venv/kiro-tasks-api && python -m pytest tests/ -v"
+  }
+}
